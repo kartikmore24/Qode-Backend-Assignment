@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+
+# Logs
+*.log
+
+# Database / Cache
+*.sqlite3
+*.db
+
+# Selenium / ChromeDriver
+chromedriver.log
+cookies.pkl
+
+# IDEs
+.vscode/
+.idea/
+
+# MacOS
+.DS_Store
